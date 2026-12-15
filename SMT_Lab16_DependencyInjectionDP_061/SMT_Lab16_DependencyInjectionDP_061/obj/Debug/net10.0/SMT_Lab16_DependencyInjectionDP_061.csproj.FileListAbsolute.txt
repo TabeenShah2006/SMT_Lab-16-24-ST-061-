@@ -1,0 +1,15 @@
+D:\SMT Labs C#\SMT_Lab16_DependencyInjectionDP_061\SMT_Lab16_DependencyInjectionDP_061\bin\Debug\net10.0\SMT_Lab16_DependencyInjectionDP_061.exe
+D:\SMT Labs C#\SMT_Lab16_DependencyInjectionDP_061\SMT_Lab16_DependencyInjectionDP_061\bin\Debug\net10.0\SMT_Lab16_DependencyInjectionDP_061.deps.json
+D:\SMT Labs C#\SMT_Lab16_DependencyInjectionDP_061\SMT_Lab16_DependencyInjectionDP_061\bin\Debug\net10.0\SMT_Lab16_DependencyInjectionDP_061.runtimeconfig.json
+D:\SMT Labs C#\SMT_Lab16_DependencyInjectionDP_061\SMT_Lab16_DependencyInjectionDP_061\bin\Debug\net10.0\SMT_Lab16_DependencyInjectionDP_061.dll
+D:\SMT Labs C#\SMT_Lab16_DependencyInjectionDP_061\SMT_Lab16_DependencyInjectionDP_061\bin\Debug\net10.0\SMT_Lab16_DependencyInjectionDP_061.pdb
+D:\SMT Labs C#\SMT_Lab16_DependencyInjectionDP_061\SMT_Lab16_DependencyInjectionDP_061\obj\Debug\net10.0\SMT_Lab16_DependencyInjectionDP_061.GeneratedMSBuildEditorConfig.editorconfig
+D:\SMT Labs C#\SMT_Lab16_DependencyInjectionDP_061\SMT_Lab16_DependencyInjectionDP_061\obj\Debug\net10.0\SMT_Lab16_DependencyInjectionDP_061.AssemblyInfoInputs.cache
+D:\SMT Labs C#\SMT_Lab16_DependencyInjectionDP_061\SMT_Lab16_DependencyInjectionDP_061\obj\Debug\net10.0\SMT_Lab16_DependencyInjectionDP_061.AssemblyInfo.cs
+D:\SMT Labs C#\SMT_Lab16_DependencyInjectionDP_061\SMT_Lab16_DependencyInjectionDP_061\obj\Debug\net10.0\SMT_Lab16_DependencyInjectionDP_061.csproj.CoreCompileInputs.cache
+D:\SMT Labs C#\SMT_Lab16_DependencyInjectionDP_061\SMT_Lab16_DependencyInjectionDP_061\obj\Debug\net10.0\SMT_Lab16_DependencyInjectionDP_061.dll
+D:\SMT Labs C#\SMT_Lab16_DependencyInjectionDP_061\SMT_Lab16_DependencyInjectionDP_061\obj\Debug\net10.0\refint\SMT_Lab16_DependencyInjectionDP_061.dll
+D:\SMT Labs C#\SMT_Lab16_DependencyInjectionDP_061\SMT_Lab16_DependencyInjectionDP_061\obj\Debug\net10.0\SMT_Lab16_DependencyInjectionDP_061.pdb
+D:\SMT Labs C#\SMT_Lab16_DependencyInjectionDP_061\SMT_Lab16_DependencyInjectionDP_061\obj\Debug\net10.0\SMT_Lab16_DependencyInjectionDP_061.genruntimeconfig.cache
+D:\SMT Labs C#\SMT_Lab16_DependencyInjectionDP_061\SMT_Lab16_DependencyInjectionDP_061\obj\Debug\net10.0\ref\SMT_Lab16_DependencyInjectionDP_061.dll
+D:\SMT Labs C#\SMT_Lab16_DependencyInjectionDP_061\SMT_Lab16_DependencyInjectionDP_061\obj\Debug\net10.0\SMT_Lab1.69A7498C.Up2Date
